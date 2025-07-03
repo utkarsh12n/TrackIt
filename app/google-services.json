@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1023217159130",
+    "project_id": "class-companion-cd731",
+    "storage_bucket": "class-companion-cd731.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1023217159130:android:0a4a2fbb5b9f7394560ee3",
+        "android_client_info": {
+          "package_name": "com.example.class_companion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBL5Mkn3Rye1gbMO5qkBM6OWZSpuczoY78"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
